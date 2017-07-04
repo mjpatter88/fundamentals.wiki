@@ -1,19 +1,15 @@
 ## Fundamentals - Wiki
 
 ### Hardware
-* Basic Logic
-    * Combinatorial (Nand, Not, And, Or, Xor)
-    * Selection (Mux, Demux)
-    * Multi-bit varieties
-    * Multi-way varieties
-* Arithmetic
-* Memory
-* Computer
+* [[Boolean Logic]]
+* [[Arithmetic]]
+* [[Memory]]
+* [[Computer]]
 ### HW/SW Interface
-* Machine Language
+* [[Machine Language]]
 ### Software
-* Assembler
-* Virtual Machine
-* Compiler
-* OS
-* High Level Languages and Applications
+* [[Assembler]]
+* [[Virtual Machine]]
+* [[Compiler]]
+* [[OS]]
+* [[High Level Languages and Applications]]
