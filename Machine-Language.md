@@ -1,0 +1,2 @@
+## Machine Language
+> "It is rather fascinating to realize how the most sophisticated software systems are, at bottom, long series of elementary instructions, each specifying a very simple and primitive operation on the underlying hardware." - p58
