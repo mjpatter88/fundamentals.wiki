@@ -1,5 +1,8 @@
 ## Fundamentals - Wiki
 
+### [Presentation](https://github.com/mjpatter88/fundamentals/blob/master/doc/How%20Computers%20Really%20Work.pdf)
+
+
 ### Hardware
 * [[Boolean Logic]]
 * [[Arithmetic]]
